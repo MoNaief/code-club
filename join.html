@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نادي البرمجة الطلابي | الجدول والانضمام</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">نادي البرمجة</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="فتح أو إغلاق القائمة"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="index.html">الرئيسية</a>
+        <a href="join.html" class="active">الجدول والانضمام</a>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الليلي">
+          🌙
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>الجدول الأسبوعي للقاءات</h1>
+          <p>مواعيد الورش التطبيقية والمختبرات المفتوحة.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>اليوم</th>
+                <th>الوقت</th>
+                <th>الموضوع</th>
+                <th>المكان</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>الأحد</td>
+                <td>4:00 م</td>
+                <td>ورشة HTML وواجهات الويب</td>
+                <td>معمل 102</td>
+              </tr>
+              <tr>
+                <td>الثلاثاء</td>
+                <td>4:00 م</td>
+                <td>تحدي CSS والتصميم المتجاوب</td>
+                <td>معمل 104</td>
+              </tr>
+              <tr>
+                <td>الخميس</td>
+                <td>3:00 م</td>
+                <td>تطبيق JavaScript التفاعلي</td>
+                <td>قاعة النشاط</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>نموذج الانضمام</h2>
+          <p>أدخل بياناتك لحجز مقعدك في المسار المناسب.</p>
+        </div>
+
+        <form class="join-form" id="joinForm" novalidate>
+          <div class="form-group">
+            <label for="studentName">الاسم الكامل</label>
+            <input type="text" id="studentName" name="studentName" placeholder="مثال: نايف العتيبي" />
+            <small class="error-msg" id="nameError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="studentEmail">البريد الإلكتروني الجامعي</label>
+            <input type="email" id="studentEmail" name="studentEmail" placeholder="name@university.edu.sa" />
+            <small class="error-msg" id="emailError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="trackSelect">المسار المطلوب</label>
+            <select id="trackSelect" name="trackSelect">
+              <option value="">اختر المسار</option>
+              <option value="web">تطوير الويب (HTML / CSS / JS)</option>
+              <option value="python">أساسيات بايثون</option>
+              <option value="git">Git وGitHub</option>
+            </select>
+            <small class="error-msg" id="trackError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="notes">ملاحظات أو خبرة سابقة (اختياري)</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="اكتب ما تحب أن تتعلمه..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">إرسال طلب الانضمام</button>
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 نادي البرمجة الطلابي — برمجة الويب</p>
+      <a href="index.html">العودة للرئيسية</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
