@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نادي البرمجة الطلابي | الرئيسية</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">نادي البرمجة</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="فتح أو إغلاق القائمة"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="index.html" class="active">الرئيسية</a>
+        <a href="join.html">الجدول والانضمام</a>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الليلي">
+          🌙
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>تعلّم، طبّق، وشارك مشاريعك</h1>
+          <p>
+            مساحة طلابية لتعلّم أساسيات البرمجة وتطوير الويب عبر ورش عملية، تحديات أسبوعية،
+            ومشاريع جماعية.
+          </p>
+          <a href="join.html" class="btn btn-primary">سجّل الآن</a>
+        </div>
+        <div class="hero-card" aria-label="صورة ورشة عمل النادي">
+          <div class="hero-badge">ورشة عمل أسبوعية</div>
+          <p class="hero-quote">“أفضل طريقة لتعلّم البرمجة هي بناء شيء حقيقي مع فريقك.”</p>
+          <ul class="hero-stats">
+            <li><strong>+120</strong> عضو نشط</li>
+            <li><strong>3</strong> مسارات تطبيقية</li>
+            <li><strong>مجاني</strong> لجميع الطلاب</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>الفعاليات القادمة</h2>
+          <p>تُعرض البطاقات ديناميكياً من مصفوفة JavaScript.</p>
+        </div>
+        <div class="events-grid" id="eventsContainer"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>الأسئلة الشائعة</h2>
+          <p>اضغط على أي سؤال لإظهار الإجابة أو إخفائها.</p>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>هل أحتاج خبرة سابقة للانضمام؟</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>لا، النادي يبدأ معك من الأساسيات ويضم مجموعات للمبتدئين والمتوسطين.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>هل العضوية والورش مجانية؟</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>نعم، جميع اللقاءات والورش والملفات التدريبية مجانية بالكامل لطلاب الجامعة.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>كيف أحصل على شهادة حضور؟</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>بحضور 75% من جلسات المسار وتسليم المشروع النهائي البسيط للورشة.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 نادي البرمجة الطلابي — برمجة الويب</p>
+      <a href="join.html">الجدول والانضمام</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
